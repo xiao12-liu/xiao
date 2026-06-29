@@ -1,0 +1,23 @@
+{
+    "name": "wuye-management-system",
+    "version": "1.0.0",
+    "description": "智慧物业管理系统",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "dependencies": {
+        "bcryptjs": "^3.0.3",
+        "cors": "^2.8.6",
+        "express": "^4.22.2",
+        "mysql2": "^3.22.5"
+    },
+    "keywords": [
+        "property",
+        "management",
+        "system"
+    ],
+    "author": "",
+    "license": "MIT"
+}
